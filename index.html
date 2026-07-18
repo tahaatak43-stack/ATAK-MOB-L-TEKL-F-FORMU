@@ -2,7 +2,8 @@
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
 <title>ATAK Teklif Formu</title>
 
 <link rel="stylesheet" href="style.css">
@@ -10,7 +11,38 @@
 
 <body>
 
+<div class="container">
+
+<img src="logo.png" class="logo">
+
 <h1>ATAK Teklif Formu</h1>
+
+<div class="card">
+
+<label>Marka</label>
+
+<select id="brand">
+<option>Beko</option>
+<option>İstikbal</option>
+</select>
+
+<label>Müşteri Adı</label>
+<input type="text" placeholder="Müşteri Adı">
+
+<label>Telefon</label>
+<input type="text" placeholder="05xx xxx xx xx">
+
+<label>Ürün</label>
+
+<select id="product">
+<option>Ürün Seçiniz</option>
+</select>
+
+<button>+ Ürün Ekle</button>
+
+</div>
+
+</div>
 
 <script src="app.js"></script>
 
